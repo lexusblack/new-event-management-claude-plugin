@@ -6,6 +6,10 @@
   "author": {
     "name": "WHITE&RED TRADE"
   },
+  "homepage": "https://neweventmanagement.pl/",
+  "supportUrl": "mailto:info@newsystems.pl",
+  "repository": "https://github.com/lexusblack/new-event-management-claude-plugin",
+  "documentationUrl": "https://github.com/lexusblack/new-event-management-claude-plugin#readme",
   "license": "MIT",
   "keywords": [
     "event-management",

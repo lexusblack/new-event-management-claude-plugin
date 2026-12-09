@@ -13,3 +13,11 @@ Ask Claude to find an event, check employee or equipment availability, review ev
 ## Data
 
 The plugin sends requests and the minimum context needed for each tool call to the declared NEW MCP server. The plugin files contain no API key or user credential and have no separate data store. NEW handles access checks and stores business records and operation history under its own policies. The plugin does not configure any other third-party connector.
+
+## Support
+
+For help with the NEW service, contact [info@newsystems.pl](mailto:info@newsystems.pl) or visit the [New Event Management website](https://neweventmanagement.pl/).
+
+## Source and documentation
+
+The plugin source and setup information are available in the [GitHub repository](https://github.com/lexusblack/new-event-management-claude-plugin).
