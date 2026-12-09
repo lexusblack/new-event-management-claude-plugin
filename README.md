@@ -14,6 +14,10 @@ Ask Claude to find an event, check employee or equipment availability, review ev
 
 The plugin sends requests and the minimum context needed for each tool call to the declared NEW MCP server. The plugin files contain no API key or user credential and have no separate data store. NEW handles access checks and stores business records and operation history under its own policies. The plugin does not configure any other third-party connector.
 
+## Privacy
+
+See the [plugin privacy notice](PRIVACY.md) for what the Claude integration processes and where confirmed NEW changes are stored.
+
 ## Support
 
 For help with the NEW service, contact [info@newsystems.pl](mailto:info@newsystems.pl) or visit the [New Event Management website](https://neweventmanagement.pl/).

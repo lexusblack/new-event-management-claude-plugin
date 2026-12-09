@@ -8,6 +8,7 @@
   },
   "homepage": "https://neweventmanagement.pl/",
   "supportUrl": "mailto:info@newsystems.pl",
+  "privacyPolicyUrl": "https://github.com/lexusblack/new-event-management-claude-plugin/blob/main/PRIVACY.md",
   "repository": "https://github.com/lexusblack/new-event-management-claude-plugin",
   "documentationUrl": "https://github.com/lexusblack/new-event-management-claude-plugin#readme",
   "license": "MIT",
