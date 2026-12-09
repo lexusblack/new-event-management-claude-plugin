@@ -1,0 +1,17 @@
+{
+  "name": "new-event-management",
+  "displayName": "New Event Management",
+  "version": "1.0.0",
+  "description": "Plan events, crew, equipment, rentals, and operational tasks in your authorized NEW workspace.",
+  "author": {
+    "name": "WHITE&RED TRADE"
+  },
+  "license": "MIT",
+  "keywords": [
+    "event-management",
+    "event-planning",
+    "crew",
+    "equipment",
+    "rentals"
+  ]
+}

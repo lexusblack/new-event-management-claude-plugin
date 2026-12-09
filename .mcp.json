@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "new-event-management": {
+      "type": "http",
+      "url": "https://mcp.newsystems.pl/mcp"
+    }
+  }
+}
